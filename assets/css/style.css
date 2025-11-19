@@ -1,0 +1,213 @@
+/* PALETĂ CULORI */
+:root {
+  --bg: #020617;
+  --bg-top: #0f172a; /* gradient superior */
+  --text-main: #e5e7eb;
+  --text-muted-light: #94a3b8;
+  --card-border: rgba(148, 163, 184, 0.35);
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+}
+
+/* =========================
+   GLOBAL
+   ========================= */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image: radial-gradient(
+    circle at top,
+    var(--bg-top),
+    var(--bg) 70%
+  );
+  color: var(--text-main);
+  font-family: system-ui, "Segoe UI", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+.text-muted-light {
+  color: var(--text-muted-light) !important;
+}
+
+main {
+  min-height: 70vh;
+}
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+.bg-dark {
+  background-color: transparent !important;
+  /* background-image: none !important; */
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.navbar {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-main) !important;
+}
+
+.nav-link {
+  color: var(--text-muted-light) !important;
+  padding-inline: 1rem !important;
+  font-size: 0.95rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--text-main) !important;
+}
+
+/* =========================
+   HERO – doar pe index
+   ========================= */
+
+.hero-section {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
+
+.hero-img-wrapper {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(148, 163, 184, 0.45);
+  background: radial-gradient(circle at 30% 20%, #1e293b, #020617 70%);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Butoane */
+
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.btn-outline-light {
+  border-color: rgba(148, 163, 184, 0.7);
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.btn-outline-light:hover {
+  /* background-color: rgba(148, 163, 184, 0.1); */
+  background-color: rgb(254, 250, 250);
+}
+
+/* =========================
+   CARDURI (index + CV)
+   ========================= */
+
+.custom-card {
+  background-color: #020617;
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.9);
+  color: #c4ccd9;
+  transition: transform 0.2s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-4px);
+}
+
+.contact-card {
+  background-color: #020617;
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+}
+
+/* =========================
+   LISTE CV
+   ========================= */
+
+.custom-list .list-group-item {
+  background-color: transparent;
+  border-color: rgba(148, 163, 184, 0.25);
+  color: var(--text-main);
+}
+
+.custom-list .list-group-item p.small {
+  color: var(--text-muted-light);
+}
+
+/* =========================
+   CONTACT
+   ========================= */
+
+.bg-dark-soft {
+  background-color: #020617 !important;
+  border: 1px solid var(--card-border);
+  border-radius: 1rem;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+}
+
+/* =========================
+   GALERIE FOTO
+   ========================= */
+
+.gallery-thumb {
+  cursor: pointer;
+  border-radius: 0.9rem;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+}
+
+.gallery-thumb:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.95);
+  opacity: 0.97;
+}
+
+.modal-content {
+  background-color: #020617;
+  border-radius: 1rem;
+  border: 1px solid var(--card-border);
+}
+
+/* =========================
+   TITLURI PAGINI INTERIOARE
+   ========================= */
+
+.page-section {
+  padding-top: 4rem !important;
+  padding-bottom: 4rem !important;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+}
