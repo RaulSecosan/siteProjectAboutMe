@@ -30,22 +30,52 @@
         <div class="collapse navbar-collapse" id="mainNavbar">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link" href="index.html">Acasă</a>
+              <a class="nav-link" href="index.php">Acasă</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="cv.html">CV</a>
+              <a class="nav-link" href="cv.php">CV</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="hobby.html">Hobby</a>
+              <a class="nav-link" href="hobby.php">Hobby</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="contact.html">Contact</a>
+              <a class="nav-link active" href="contact.php">Contact</a>
             </li>
           </ul>
         </div>
       </div>
     </nav>
 
+    <?php
+     $nume = "Raul";
+      echo $nume."<br/>";
+      $listaEducatie = [
+        ["nume_institutie" => "UPT", 
+        "an_inceput" => 2025, 
+        "an_sfarsit" => 2027
+        ],
+
+        ["nume_institutie" => "Vest", 
+        "an_inceput" => 2022, 
+        "an_sfarsit" => 2025
+        ],
+      ];
+      // var_dump($listaEducatie);
+
+      // foreach($listaEducatie as $elementEducatie){
+      //   echo "<p> $elementEducatie </p>";
+      // }
+
+        foreach($listaEducatie as $elementEducatie){
+          foreach($elementEducatie as $educatie){
+            echo $educatie. "/br";
+          }
+        // var_dump($elementEducatie);
+        // echo "<br/>";
+      }
+      // echo $listaEducatie["nume_institutie"];
+
+     ?>
     <!-- CONTINUT -->
     <main class="page-section">
       <div class="container">
@@ -100,8 +130,8 @@
           <div class="col-lg-6">
             <h2 class="h4 mb-3">Date de contact</h2>
             <p class="text-muted-light">
-              Pentru colaborări, întrebări sau idei de proiect, mă poți
-              contacta folosind formularul sau datele de mai jos.
+              Pentru colaborări, întrebări sau idei de proiect, mă poți contacta
+              folosind formularul sau datele de mai jos.
             </p>
 
             <ul class="list-unstyled text-muted-light mb-3">
@@ -109,16 +139,13 @@
               <li><strong>Telefon:</strong> (+4) 0757 437 908</li>
               <li><strong>E-mail:</strong> raulalin_2001@yahoo.com</li>
             </ul>
-
           </div>
         </div>
       </div>
     </main>
 
     <footer class="py-4 text-center text-muted-light">
-      <div class="container small">
-        © 2025 Raul Secoșan · Pagina de contact
-      </div>
+      <div class="container small">© 2025 Raul Secoșan · Pagina de contact</div>
     </footer>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

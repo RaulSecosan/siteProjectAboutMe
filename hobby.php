@@ -30,16 +30,16 @@
         <div class="collapse navbar-collapse" id="mainNavbar">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link" href="index.html">Acasă</a>
+              <a class="nav-link" href="index.php">Acasă</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="cv.html">CV</a>
+              <a class="nav-link" href="cv.php">CV</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link active" href="hobby.html">Hobby</a>
+              <a class="nav-link active" href="hobby.php">Hobby</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="contact.html">Contact</a>
+              <a class="nav-link" href="contact.php">Contact</a>
             </li>
           </ul>
         </div>
