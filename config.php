@@ -1,4 +1,7 @@
 <?php
+// pornim sesiunea pentru login / logout
+session_start();
+
 // Datele de conexiune – adaptati după nevoie
 $host = "localhost";
 $user = "root";
@@ -13,13 +16,16 @@ if ($conn->connect_error) {
     die("Conexiunea a eșuat: " . $conn->connect_error);
 }
 
-// Setarea charset-ului pentru a evita probleme cu diacriticele
+// Setarea charset-ului pentru diacritice
 $conn->set_charset("utf8mb4");
 
-// Dacă vrei să afișezi un mesaj la conectare (opțional, doar pt. test)
-// echo "Conexiune reușită!";
+// functie simpla – verificam daca este cineva logat
+function is_logged_in() {
+    return isset($_SESSION['user_id']);
+}
 
-
-mysqli_select_db($conn, $dbname);
+function current_username() {
+    return isset($_SESSION['username']) ? $_SESSION['username'] : null;
+}
 
 ?>
