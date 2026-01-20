@@ -24,8 +24,13 @@ function is_logged_in() {
     return isset($_SESSION['user_id']);
 }
 
+function is_admin() {
+    return isset($_SESSION['user_type']) && $_SESSION['user_type'] === 'admin';
+}
+
 function current_username() {
     return isset($_SESSION['username']) ? $_SESSION['username'] : null;
 }
+
 
 ?>

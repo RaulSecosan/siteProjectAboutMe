@@ -47,36 +47,8 @@ if (isset($_POST['register'])) {
 
   <body>
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-      <div class="container">
-        <a class="navbar-brand" href="index.php">RS</a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#mainNavbar"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
+    <?php include __DIR__ . "/navbar.php"; ?>
 
-        <div class="collapse navbar-collapse" id="mainNavbar">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="index.php">Acasă</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="cv.php">CV</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="hobby.php">Hobby</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contact.php">Contact</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
 
     <!-- CONȚINUT -->
     <main class="page-section">
