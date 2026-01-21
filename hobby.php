@@ -14,8 +14,8 @@
 
   <body>
     <!-- NAVBAR -->
-    <?php include __DIR__ . "/navbar.php"; ?>
-
+    <?php include 'includes/navbar.php'; ?>
+    
     <!-- CONTINUT -->
     <main class="page-section">
       <div class="container">

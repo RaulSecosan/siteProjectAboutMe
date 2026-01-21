@@ -42,14 +42,13 @@ if (isset($_POST['login'])) {
 
   <body>
    <!-- NAVBAR -->
-    <?php include __DIR__ . "/navbar.php"; ?>
-
+    <?php include 'includes/navbar.php'; ?>
 
     <main class="page-section">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-md-6 col-lg-5">
-            <div class="contact-card">
+            <div class="contact-card p-4">
               <h1 class="mb-3">Login</h1>
 
               <?php if ($mesaj !== ""): ?>

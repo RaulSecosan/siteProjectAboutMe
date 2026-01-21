@@ -27,7 +27,7 @@ if (session_status() === PHP_SESSION_NONE) {
 $currentPage = basename($_SERVER['PHP_SELF']);
 ?>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<nav class="navbar navbar-expand-lg bg-dark fixed-top shadow-sm">
   <div class="container">
 
     <!-- LOGO -->

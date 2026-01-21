@@ -17,13 +17,11 @@
 
   <body>
     <?php require_once "config.php"; ?>
-    
-   <!-- NAVBAR -->
-    <?php include __DIR__ . "/navbar.php"; ?>
 
+   <!-- NAVBAR -->
+   <?php include 'includes/navbar.php'; ?>
     
-    <!-- HERO, sectiunea de prezentare de pe pagina principala -->
-    <!-- <header class="hero-section py-5"> -->
+    <!-- HERO -->
     <header class="hero-section">
       <div class="container">
         <!-- g-4 spatiu intre coloane -->
@@ -37,8 +35,8 @@
               spre simplitate și performanță
             </p>
 
-            <a href="cv.html" class="btn btn-primary btn-lg me-2">Vezi CV</a>
-            <a href="hobby.html" class="btn btn-outline-light btn-lg">
+            <a href="cv.php" class="btn btn-primary btn-lg me-2">Vezi CV</a>
+            <a href="hobby.php" class="btn btn-outline-light btn-lg">
               Galerie hobby
             </a>
           </div>

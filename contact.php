@@ -112,7 +112,7 @@ $comentarii = $conn->query("SELECT * FROM comments ORDER BY created_at DESC, id 
   <body>
     
     <!-- NAVBAR -->
-    <?php include __DIR__ . "/navbar.php"; ?>
+    <?php include 'includes/navbar.php'; ?>
 
     <!-- CONȚINUT -->
     <main class="page-section">
@@ -125,8 +125,8 @@ $comentarii = $conn->query("SELECT * FROM comments ORDER BY created_at DESC, id 
 
         <div class="row">
           <!-- FORMULAR CONTACT -->
-          <div class="col-lg-7 mb-4">
-            <div class="contact-card">
+          <div class="col-lg-7 mb-4 ">
+            <div class="contact-card p-4">
               <form method="post" enctype="multipart/form-data">
                 <div class="mb-3">
                   <label class="form-label">Nume</label>
@@ -182,9 +182,9 @@ $comentarii = $conn->query("SELECT * FROM comments ORDER BY created_at DESC, id 
 
           <!-- DATE DE CONTACT -->
           <div class="col-lg-5 mb-4">
-            <div class="contact-card">
+            <div class="contact-card p-4">
               <h2 class="h4 mb-3">Date de contact</h2>
-              <p class="text-muted">
+              <p class="text-muted-light">
                 Pentru colaborări, întrebări sau idei de proiect, mă poți contacta folosind
                 formularul sau datele de mai jos.
               </p>

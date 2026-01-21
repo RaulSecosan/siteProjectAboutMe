@@ -7,6 +7,7 @@
   --card-border: rgba(148, 163, 184, 0.35);
   --primary: #2563eb;
   --primary-hover: #1d4ed8;
+  --nav-height: 72px;
 }
 
 /* =========================
@@ -20,6 +21,7 @@ body {
 
 body {
   margin: 0;
+  padding-top: var(--nav-height);
   background-color: var(--bg);
   background-image: radial-gradient(
     circle at top,
@@ -47,9 +49,8 @@ main {
    ========================= */
 
 .bg-dark {
-  background-color: transparent !important;
-  /* background-image: none !important; */
-  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  background-color: var(--bg-top) !important;
+  border-bottom: 1px solid rgba(71, 70, 120, 0.434);
 }
 
 .navbar {
@@ -180,7 +181,10 @@ main {
 .gallery-thumb {
   cursor: pointer;
   border-radius: 0.9rem;
-  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    opacity 0.18s ease;
 }
 
 .gallery-thumb:hover {
